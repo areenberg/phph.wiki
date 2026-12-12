@@ -54,8 +54,6 @@ The methods concerning the waiting time take the argument `method`, which sets t
 * `"ramaswami"`: The uniformization series of Ramaswami and Lucantoni (1985). The coefficients of the series are derived the first time they are needed and then reused.
 * `"brute"`: Builds the QBD process observed by the waiting customers and evaluates it by uniformization. It is only available in `waitdist` and is kept mainly for research purposes.
 
-The methods give the same results to within the tolerance `eps`, and can be used to cross-check the results.
-
 ## Methods
 
 ### `meanwaitingtime`
