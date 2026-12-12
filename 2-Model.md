@@ -37,12 +37,12 @@ Note: Input validation is performed automatically. If validation fails, a `TypeE
 
 ## Actual and virtual metrics
 
-Most methods take the argument `type`, which sets who observes the queue.
+Most methods take the argument `type`, which defines how the queue is observed.
 
 * `"actual"` (default): The metric as observed by the arriving customers, e.g. the waiting time of an arriving customer.
 * `"virtual"`: The metric as observed by Poisson arrivals, i.e. the time average, e.g. the waiting time a customer would have if it arrived at a random point in time.
 
-The two types are equal if the arrivals form a Poisson process.
+The two types are equal if the arrival process is Poisson.
 
 ## Waiting time methods
 
