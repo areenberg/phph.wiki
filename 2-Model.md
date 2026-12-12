@@ -35,8 +35,6 @@ Note: Input validation is performed automatically. If validation fails, a `TypeE
 
 * `boundarymethod (str, default="rk")`: The algorithm deriving the probabilities of the levels below the number of servers. Choose between `"rk"`, the level-dependent matrices R<sub>k</sub> (Baumann & Sandmann, 2010), `"gauss"`, Gaussian elimination of the generator of the boundary levels, and `"power"`, the power method on the generator of the boundary levels (Stewart, 2009).
 
-The alternative algorithms of `neutsmethod` and `boundarymethod` give the same results to within the tolerance `eps`, and can be used to cross-check the results.
-
 ## Actual and virtual metrics
 
 Most methods take the argument `type`, which sets who observes the queue.
